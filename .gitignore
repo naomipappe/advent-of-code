@@ -1,0 +1,13 @@
+build/
+dbuild/
+
+target/
+
+.vscode/
+
+.zig-cache
+zig-out
+
+2015/inputs
+2023/inputs
+2026/inputs
