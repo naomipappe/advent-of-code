@@ -12,7 +12,7 @@ int main()
     std::ifstream         file       = std::ifstream(input_path);
     if (!file)
     {
-        std::println(stderr, "Could not open file at {}", input_path.c_str());
+        std::println(stderr, "Could not open file at {}", input_path.string());
         return EXIT_FAILURE;
     }
     std::string buffer;

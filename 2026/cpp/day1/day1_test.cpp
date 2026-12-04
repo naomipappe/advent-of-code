@@ -1,7 +1,9 @@
 #include "solution.hpp"
 
-#include <cstdint>
 #include <gtest/gtest.h>
+
+#include <cstdint>
+#include <array>
 
 TEST(Day1, Part1)
 {

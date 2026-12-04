@@ -1,7 +1,7 @@
 #include "solution.hpp"
 
 #include <gtest/gtest.h>
-
+#include <array>
 TEST(Day1, Part1)
 {
     std::array<std::pair<const char*, int32_t>, 2> cases = { { { "2x3x4", 58 }, { "1x1x10", 43 } } };

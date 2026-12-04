@@ -15,7 +15,7 @@ int main()
 
     if (!input)
     {
-        std::println(stderr, "Could not open file at {}", input_path.c_str());
+        std::println(stderr, "Could not open file at {}", input_path.string());
         return EXIT_FAILURE;
     }
 
