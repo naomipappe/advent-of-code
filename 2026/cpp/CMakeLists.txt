@@ -4,3 +4,4 @@ set(INPUTS_DIR ${YEAR_DIR}/inputs CACHE BOOL "" FORCE)
 
 add_subdirectory(day1)
 add_subdirectory(day2)
+add_subdirectory(day3)
