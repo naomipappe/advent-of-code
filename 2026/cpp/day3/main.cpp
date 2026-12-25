@@ -22,6 +22,7 @@ int main()
         mat.emplace_back(buffer.begin(), buffer.end());
     }
 
-    std::println("{}", count_squares(mat));
+    std::println("{}", count_squares_grid_aligned(mat));
+    std::println("{}", count_squares_grid_general(mat));
     return 0 ;
 }

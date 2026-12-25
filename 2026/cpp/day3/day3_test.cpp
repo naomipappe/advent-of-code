@@ -20,48 +20,48 @@ std::vector<std::vector<char>> as_mat(std::string_view in)
 
 TEST(Day3, Part1)
 {
-    EXPECT_EQ(count_squares(as_mat(R"(#...#
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(#...#
 .....
 .....
 .....
 #...#
 )")),
               1);
-    EXPECT_EQ(count_squares(as_mat(R"(.#..#
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(.#..#
 .....
 .....
 .#..#
 .....
 )")),
               1);
-    EXPECT_EQ(count_squares(as_mat(R"(.....
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(.....
 .....
 .##..
 .##..
 .....
 )")),
               1);
-    EXPECT_EQ(count_squares(as_mat(R"(#.###
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(#.###
 .##.#
 ##.##
 .#.#.
 .##.#
 )")),
               1);
-    EXPECT_EQ(count_squares(as_mat(R"(#..#
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(#..#
 .##.
 .##.
 #..#
 )")),
               2);
-    EXPECT_EQ(count_squares(as_mat(R"(#...#
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(#...#
 .....
 ..#.#
 .....
 #.#.#
 )")),
               2);
-    EXPECT_EQ(count_squares(as_mat(R"(#...#..
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(#...#..
 .......
 ..#...#
 .......
@@ -70,20 +70,20 @@ TEST(Day3, Part1)
 ..#...#
 )")),
               2);
-    EXPECT_EQ(count_squares(as_mat(R"(.##..
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(.##..
 .##.#
 .....
 #.##.
 ..##.
 )")),
               2);
-    EXPECT_EQ(count_squares(as_mat(R"(#.#.#
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(#.#.#
 .....
 #.#.#
 .....
 #.#.#)")),
               5);
-    EXPECT_EQ(count_squares(as_mat(R"(#####
+    EXPECT_EQ(count_squares_grid_aligned(as_mat(R"(#####
 #####
 #####
 #####
